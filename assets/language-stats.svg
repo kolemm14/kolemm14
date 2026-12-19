@@ -3,27 +3,27 @@
 <text x="28" y="34" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">LANGUAGES USED</text>
 <text x="28" y="54" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="11">Share of detected code across public repositories</text>
 <circle cx="150" cy="151" r="58" fill="none" stroke="#292929" stroke-width="22"/>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#FF3B30" stroke-width="22" stroke-dasharray="225.61 138.82" stroke-dashoffset="-0.00" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#FF3B30" stroke-width="22" stroke-dasharray="225.42 139.00" stroke-dashoffset="-0.00" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="90" r="5" fill="#FF3B30"/>
 <text x="284" y="94" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">Rust</text>
 <text x="720" y="94" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">61.9%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#00C2FF" stroke-width="22" stroke-dasharray="63.28 301.15" stroke-dashoffset="-225.61" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#00C2FF" stroke-width="22" stroke-dasharray="63.23 301.20" stroke-dashoffset="-225.42" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="118" r="5" fill="#00C2FF"/>
 <text x="284" y="122" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">C++</text>
-<text x="720" y="122" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">17.4%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#FFD60A" stroke-width="22" stroke-dasharray="32.43 332.00" stroke-dashoffset="-288.89" transform="rotate(-90 150 151)"/>
+<text x="720" y="122" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">17.3%</text>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#FFD60A" stroke-width="22" stroke-dasharray="32.70 331.73" stroke-dashoffset="-288.65" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="146" r="5" fill="#FFD60A"/>
 <text x="284" y="150" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">Python</text>
-<text x="720" y="150" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">8.9%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#30D158" stroke-width="22" stroke-dasharray="16.78 347.65" stroke-dashoffset="-321.31" transform="rotate(-90 150 151)"/>
+<text x="720" y="150" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">9.0%</text>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#30D158" stroke-width="22" stroke-dasharray="16.76 347.66" stroke-dashoffset="-321.34" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="174" r="5" fill="#30D158"/>
 <text x="284" y="178" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">JavaScript</text>
 <text x="720" y="178" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">4.6%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#BF5AF2" stroke-width="22" stroke-dasharray="6.26 358.16" stroke-dashoffset="-338.09" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#BF5AF2" stroke-width="22" stroke-dasharray="6.26 358.17" stroke-dashoffset="-338.11" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="202" r="5" fill="#BF5AF2"/>
 <text x="284" y="206" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">WGSL</text>
 <text x="720" y="206" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">1.7%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#FF9F0A" stroke-width="22" stroke-dasharray="20.07 344.36" stroke-dashoffset="-344.36" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#FF9F0A" stroke-width="22" stroke-dasharray="20.06 344.37" stroke-dashoffset="-344.37" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="230" r="5" fill="#FF9F0A"/>
 <text x="284" y="234" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">Other</text>
 <text x="720" y="234" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">5.5%</text>
