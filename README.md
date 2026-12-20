@@ -80,7 +80,7 @@ I learn by building real projects, exploring system internals and experimenting 
 
 | Public repositories | Stars earned | Forks | Followers |
 |:--:|:--:|:--:|:--:|
-| **6** | **5** | **0** | **1** |
+| **6** | **6** | **0** | **1** |
 
 **Most used languages:** `Rust`, `C++`, `Python`, `JavaScript`, `WGSL`, `TypeScript`
 
@@ -94,11 +94,11 @@ I learn by building real projects, exploring system internals and experimenting 
 
 | Repository | Description | Stars |
 |:--|:--|:--:|
-| [**Debian-Hyprland-Custom**](https://github.com/kolemm14/Debian-Hyprland-Custom) | No description provided. | 5 |
+| [**Debian-Hyprland-Custom**](https://github.com/kolemm14/Debian-Hyprland-Custom) | No description provided. | 6 |
 | [**effect-craft-lite-windows**](https://github.com/kolemm14/effect-craft-lite-windows) | No description provided. | 0 |
 | [**effect-craft-lite-linux**](https://github.com/kolemm14/effect-craft-lite-linux) | No description provided. | 0 |
 
-<sub>Last updated: 2026-12-20 12:35 UTC</sub>
+<sub>Last updated: 2026-12-20 21:44 UTC</sub>
 <!-- PROFILE-STATS:END -->
 
 ## <img src="https://img.shields.io/badge/06-CONNECT-B91C1C?style=flat-square" />
