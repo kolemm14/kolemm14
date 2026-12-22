@@ -3,15 +3,15 @@
 <text x="28" y="34" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">LANGUAGES USED</text>
 <text x="28" y="54" fill="#a1a1aa" font-family="Arial,sans-serif" font-size="11">Share of detected code across public repositories</text>
 <circle cx="150" cy="151" r="58" fill="none" stroke="#292929" stroke-width="22"/>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#FF3B30" stroke-width="22" stroke-dasharray="224.55 139.87" stroke-dashoffset="-0.00" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#FF3B30" stroke-width="22" stroke-dasharray="224.54 139.89" stroke-dashoffset="-0.00" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="90" r="5" fill="#FF3B30"/>
 <text x="284" y="94" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">Rust</text>
 <text x="720" y="94" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">61.6%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#00C2FF" stroke-width="22" stroke-dasharray="62.98 301.44" stroke-dashoffset="-224.55" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#00C2FF" stroke-width="22" stroke-dasharray="62.98 301.45" stroke-dashoffset="-224.54" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="118" r="5" fill="#00C2FF"/>
 <text x="284" y="122" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">C++</text>
 <text x="720" y="122" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">17.3%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#FFD60A" stroke-width="22" stroke-dasharray="33.79 330.64" stroke-dashoffset="-287.53" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#FFD60A" stroke-width="22" stroke-dasharray="33.81 330.62" stroke-dashoffset="-287.52" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="146" r="5" fill="#FFD60A"/>
 <text x="284" y="150" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">Python</text>
 <text x="720" y="150" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">9.3%</text>
@@ -19,7 +19,7 @@
 <circle cx="270" cy="174" r="5" fill="#30D158"/>
 <text x="284" y="178" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">JavaScript</text>
 <text x="720" y="178" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">4.6%</text>
-<circle cx="150" cy="151" r="58" fill="none" stroke="#BF5AF2" stroke-width="22" stroke-dasharray="6.24 358.19" stroke-dashoffset="-338.02" transform="rotate(-90 150 151)"/>
+<circle cx="150" cy="151" r="58" fill="none" stroke="#BF5AF2" stroke-width="22" stroke-dasharray="6.24 358.19" stroke-dashoffset="-338.03" transform="rotate(-90 150 151)"/>
 <circle cx="270" cy="202" r="5" fill="#BF5AF2"/>
 <text x="284" y="206" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="13">WGSL</text>
 <text x="720" y="206" text-anchor="end" fill="#e4e4e7" font-family="Arial,sans-serif" font-size="12">1.7%</text>
